@@ -1,0 +1,30 @@
+baseURL = 'https://josemoreno.pt/'
+languageCode = 'en-us'
+defaultContentLanguage = 'en'
+title = 'José Pinto | Portefólio'
+theme = 'hugo-coder'
+
+[params]
+  author = "José Pinto"
+  info = "Aspiring Software Developer"
+  description = "Personal portfolio showcasing software development projects and technical skills."
+  keywords = "software development, programming, C, Python, portfolio"
+  colorScheme = "dark"
+  hideColorSchemeToggle = false
+
+[[menu.main]]
+  name = "About"
+  weight = 1
+  url = "/about/"
+
+[[menu.main]]
+  name = "Projects"
+  weight = 2
+  url = "/projects/"
+
+[[menu.main]]
+  name = "Contact"
+  weight = 3
+  url = "/contact/"
+
+
